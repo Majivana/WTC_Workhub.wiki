@@ -16,5 +16,5 @@ Student sign-in
 -> notification and progress update
 ```
 
-This Wiki source is based on supplied current-system evidence and explicitly labels proposed
+This Wiki source is based on the current-system evidence and explicitly labels proposed
 redesign decisions.
